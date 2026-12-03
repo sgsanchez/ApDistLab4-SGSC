@@ -11,6 +11,9 @@ _rev.pdf
 # Material de catedra (no se publica en el repositorio)
 Origenes/
 
+# Documentos y evidencias de uso interno
+Entregables/
+
 # Configuracion local del editor
 .vscode/
 .idea/
