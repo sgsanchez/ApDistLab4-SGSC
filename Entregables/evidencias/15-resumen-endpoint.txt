@@ -1,0 +1,11 @@
+﻿PS> curl.exe -i http://localhost:3000/logs/resumen
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 52
+ETag: W/"34-dYHyX6UrEzveH16oR+KuIMoS6gw"
+Date: Wed, 02 Dec 2026 02:59:49 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"INFO":14,"HTTP":38,"WARN":11,"DEBUG":17,"ERROR":6}

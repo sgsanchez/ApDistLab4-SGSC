@@ -1,0 +1,36 @@
+﻿PS> curl.exe -i http://localhost:3000/
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 43
+ETag: W/"2b-OLt7D+PMAxBzQzvd7Bo6y81sOc4"
+Date: Wed, 02 Dec 2026 02:55:42 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"API de manejo de logs activa."}
+
+PS> curl.exe -i http://localhost:3000/users
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 88
+ETag: W/"58-lsgmFXbcEzRH7cYZoHk3BYH+n38"
+Date: Wed, 02 Dec 2026 02:55:42 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"id":1,"name":"Ana Torres"},{"id":2,"name":"Luis Perez"},{"id":3,"name":"Maria Vega"}]
+
+PS> curl.exe -i http://localhost:3000/users/2
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 28
+ETag: W/"1c-jQXLLNqBb7B2qt/jLONlmlgUeFw"
+Date: Wed, 02 Dec 2026 02:55:42 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":2,"name":"Luis Perez"}
+
